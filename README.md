@@ -3,8 +3,11 @@ Cal State Fullerton Databasese-332 Class Project
 
 #Creators
 * Fabian Osegueda
-* Rick <lastname>
+* <Name>
+* <Name>
 
 #languages
-* sql
-* php
+* MySql
+* PHP
+* HTML
+* CSS

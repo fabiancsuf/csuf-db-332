@@ -1,0 +1,69 @@
+
+
+* Languages:
+	* CSS: Style language
+	* HTML: Front-end(UI)
+	* PHP: backend
+	* SQL: Database
+
+PHP Syntax:
+	* Extension: .php
+
+Variables:
+	$<var_name>: 
+		* Ex: $name = "Fabian"
+
+Cout:
+	* echo
+
+Comments:
+	* // Comment
+
+functions:
+	* Ex: 
+
+	<?php>
+		function addNumber(int $a, int $b): int
+		{
+			return $a + $b;
+		}
+
+		$result = addNumber(2, 3);
+
+		echo $result;
+	?>
+
+Arrays:
+
+	$numbers = [10, 20, 30];
+	echo $numbers[0];
+
+Array-Maps:
+
+	$user = [
+		"name" => "fabian",
+		"age" => 31	
+	];
+
+	echo $user["name"];
+		
+
+
+PHP and HTML integration
+
+ex:
+
+
+<?php
+
+
+	$name = "bob";
+	echo "<h2> Hello, $name </h2>";
+
+?>
+
+Outputting PHP in HTML
+
+<h1>
+	Welcome, <?= htmlspecialchars($name) ?>
+</h1>
