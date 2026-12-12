@@ -1,0 +1,322 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #05070c;
+    color: #ffffff;
+    isolation: isolate;
+}
+
+/* Animated background layers */
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    inset: -35%;
+    z-index: -1;
+    pointer-events: none;
+    filter: blur(30px);
+}
+
+/* Blue flowing layer */
+body::before {
+    background:
+        radial-gradient(
+            ellipse at 30% 35%,
+            #315b96 0%, transparent 35%
+        ),
+        radial-gradient(
+            ellipse at 70% 65%,
+            #234c91 0%, transparent 40%
+        );
+
+    animation: lavaFlow 8s ease-in-out infinite alternate;
+}
+
+/* Metallic gray flowing layer */
+body::after {
+    background:
+        radial-gradient(
+            ellipse at 65% 25%,
+            #6b7280 0%, transparent 28%
+        ),
+        radial-gradient(
+            ellipse at 25% 80%,
+            #343b48 0%, transparent 30%
+        );
+
+    animation: lavaFlow 12s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes lavaFlow {
+    0% {
+        transform: translate(-15%, -10%)
+                   rotate(-15deg) scale(1);
+    }
+
+    50% {
+        transform: translate(10%, 15%)
+                   rotate(20deg) scale(1.2);
+    }
+
+    100% {
+        transform: translate(15%, -10%)
+                   rotate(-10deg) scale(1.05);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body::before,
+    body::after {
+        animation: none;
+    }
+}
+
+.container
+{
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	width:  100%;
+	height: 100%;
+}
+
+.component-container
+{
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	width:  100%;
+	height: 100%;
+
+}
+
+.logo
+{
+	width:	300px;
+	height:	300px;;
+
+	
+}
+
+/* ==============================
+   Main Container
+   ============================== */
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    padding: 32px;
+    box-sizing: border-box;
+
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: #ffffff;
+}
+
+
+/* ==============================
+   Glass Component Container
+   ============================== */
+
+.component-container {
+    width: 100%;
+    max-width: 600px;
+    padding: 32px;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        145deg,
+        rgba(23, 35, 53, 0.85),
+        rgba(8, 13, 23, 0.90)
+    );
+
+    backdrop-filter: blur(24px);
+
+    border: 1px solid rgba(145, 180, 228, 0.30);
+    border-radius: 18px;
+
+    box-shadow:
+        0 15px 50px rgba(0, 0, 0, 0.45),
+        0 0 30px rgba(49, 91, 150, 0.20),
+        inset 0 1px 0 rgba(255, 255, 255, 0.10);
+}
+
+
+/* ==============================
+   Form Layout
+   ============================== */
+
+.component-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+
+
+/* ==============================
+   Individual Form Rows
+   ============================== */
+
+.component-container form > div {
+    display: grid;
+
+    grid-template-columns: 160px minmax(0, 1fr);
+
+    align-items: center;
+    gap: 16px;
+}
+
+
+/* ==============================
+   Labels
+   ============================== */
+
+.component-container label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+
+    color: #cbd5e1;
+}
+
+
+/* ==============================
+   Input Fields
+   ============================== */
+
+.component-container input {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+
+    padding: 12px 14px;
+
+    background: rgba(8, 13, 23, 0.65);
+
+    border: 1px solid rgba(100, 116, 139, 0.40);
+    border-radius: 8px;
+
+    color: #f1f5f9;
+    font-size: 14px;
+
+    outline: none;
+
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        background 0.25s ease;
+}
+
+
+/* ==============================
+   Input Hover
+   ============================== */
+
+.component-container input:hover {
+    border-color: #527fbd;
+}
+
+
+/* ==============================
+   Input Focus / Blue Glow
+   ============================== */
+
+.component-container input:focus {
+    background: rgba(15, 23, 42, 0.90);
+
+    border-color: #82b1f5;
+
+    box-shadow:
+        0 0 0 3px rgba(49, 91, 150, 0.20),
+        0 0 18px rgba(82, 127, 189, 0.35);
+}
+
+.component-container input::placeholder {
+    color: #64748b;
+}
+
+
+/* ==============================
+   Submit Button Layout
+   ============================== */
+
+.component-container form > button {
+    width: 100%;
+    margin-top: 12px;
+}
+
+
+/* ==============================
+   Responsive Layout
+   ============================== */
+
+@media (max-width: 540px) {
+
+    .container {
+        padding: 16px;
+    }
+
+    .component-container {
+        padding: 24px;
+    }
+
+    .component-container form > div {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+th, td {
+    padding: 14px 18px;
+    text-align: left;
+    border-bottom: 1px solid #30394b;
+}
+
+th {
+    background-color: #202b40;
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+td {
+    color: #d1d9e6;
+    background-color: #111b2e;
+}
+
+tbody tr:hover td {
+    background-color: #263650;
+    transition: background-color 0.2s ease;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.component-container {
+    width: 90%;
+    max-width: 550px;
+    box-sizing: border-box;
+}
+
+.component-container h2 {
+    text-align: center;
+}

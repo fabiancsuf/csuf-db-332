@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+
+<html>
+	<head>
+		<title>stud_create</title>
+		<link rel="stylesheet" href="../css/btn.css">
+		<link rel="stylesheet" href="../css/index.css">
+	</head>
+	<body class="container">
+		<a href="../index.html">
+			<img class="logo" src="../images/logo.png" alt="UniDB-Logo">
+		</a>
+		<div class="component-container">
+			<form action="stud_create.php" method="POST">	
+			<div>
+				<label>CWID</label>
+				<input type="text" name="stud_cwid" required>
+			</div>
+			<div>
+				<label>FIRST-NAME</label>
+				<input type="text" name="stud_first_name" required>
+			</div>
+			<div>
+				<label>LAST-NAME</label>
+				<input type="text" name="stud_last_name" required>
+			</div>
+			<div>
+				<label>ADDRESS</label>
+				<input type="text" name="stud_address" required>
+			</div>
+			<div>
+				<label>PHONE-NUMBER</label>
+				<input type="text" name="stud_phone_number" required>
+			</div>
+			<div>
+				<label>MAJOR</label>
+				<input type="text" name="stud_major" required>
+			</div>
+			<div>
+				<label>DEPARTMENT-NUMBER</label>
+				<input type="text" name="stud_dep_number" required>
+			</div>
+			<button class="btn" type="submit">
+				SUBMIT
+			</button>
+			</form>	
+		</div>
+	</body>
+</html>

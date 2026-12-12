@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html>
+
+	<head>
+		<title>sec_create</title>
+		<link rel="stylesheet" href="../css/btn.css">
+		<link rel="stylesheet" href="../css/index.css">
+	</head>
+	<body class="container">
+		<a href="../index.html">
+			<img class="logo" src="../images/logo.png" alt="UniDB-Logo">
+		</a>
+		<div class="component-container">
+			<form action="sec_create.php" method="POST">	
+			<div>
+				<label>SECTION-NUMBER</label>
+				<input type="text" name="sec_number" required>
+			</div>
+			<div>
+				<label>COURSE-NUMBER</label>
+				<input type="text" name="sec_cour_number" required>
+			</div>
+			<div>
+				<label>CLASSROOM</label>
+				<input type="text" name="sec_class_room" required>
+			</div>
+			<div>
+				<label>#-SEATS</label>
+				<input type="text" name="sec_number_of_seats" required>
+			</div>
+			<div>
+				<label>MEETING-DAYS</label>
+				<input type="text" name="sec_meet_days" required>
+			</div>
+			<div>
+				<label>START-TIME</label>
+				<input type="text" name="sec_start_time" required>
+			</div>
+			<div>
+				<label>END-TIME</label>
+				<input type="text" name="sec_end_time" required>
+			</div>
+			<div>
+				<label>PROFESSOR-SSN</label>
+				<input type="text" name="sec_prof_ssn" required>
+			</div>
+			<button class="btn" type="submit">
+				SUBMIT
+			</button>
+			</form>	
+		</div>
+	</body>
+</html>

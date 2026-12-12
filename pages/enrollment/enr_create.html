@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html>
+
+	<head>
+		<title>enr_create</title>
+		<link rel="stylesheet" href="../css/btn.css">
+		<link rel="stylesheet" href="../css/index.css">
+	</head>
+	<body class="container">
+		<a href="../index.html">
+			<img class="logo" src="../images/logo.png" alt="UniDB-Logo">
+		</a>
+		<div class="component-container">
+			<form action="enr_create.php" method="POST">	
+			<div>
+				<label>STUDENT-CWID</label>
+				<input type="text" name="enr_stud_cwid" required>
+			</div>
+			<div>
+				<label>COURSE-NUMBER</label>
+				<input type="text" name="enr_cour_number" required>
+			</div>
+			<div>
+				<label>SECTION-NUMBER</label>
+				<input type="text" name="enr_sec_number" required>
+			</div>
+			<div>
+				<label>GRADE</label>
+				<input type="text" name="enr_grade" required>
+			</div>
+			<button class="btn" type="submit">
+				SUBMIT
+			</button>
+			</form>	
+		</div>
+	</body>
+</html>

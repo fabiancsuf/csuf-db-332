@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+
+<html>
+	<head>
+		<title> Student Search </title>
+	</head>
+
+	<body>
+		<h1> Search for a Student </h1>
+
+
+		<!-- action: when form is submitted, method chosen to act on is POST, and we are going to run php file(action) -->
+		<form action="../connection/search.php" method="GET">
+
+			<label> Student ID:</label>
+			<!-- Value must be inputed for this to run, due to required keyword -->
+			<input	
+				type="text"
+				name="stud_cwid"
+				required	
+			> 
+		
+			<button type="submit">Search</button>
+		</form>
+
+	</body>
+</html>

@@ -1,10 +1,30 @@
 
 
+
+
+
+
+
+
+
+
 * Languages:
 	* CSS: Style language
 	* HTML: Front-end(UI)
 	* PHP: backend
 	* SQL: Database
+
+
+
+
+System Layout:
+	HTML
+	 |
+	 |
+	PHP
+	 |
+	 |
+	MySQL
 
 PHP Syntax:
 	* Extension: .php
@@ -67,3 +87,18 @@ Outputting PHP in HTML
 <h1>
 	Welcome, <?= htmlspecialchars($name) ?>
 </h1>
+
+
+
+
+
+More about pipeline:
+
+
+
+
+Web Browser:
+	* client-send:
+		* GET: Retrieve from data base wihtout modifying state
+		* POST: submits informatino to server for processing (modification intended)
+

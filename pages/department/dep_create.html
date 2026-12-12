@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+
+<html>
+	<head>
+		<title>dep_create</title>
+		<link rel="stylesheet" href="../css/btn.css">
+		<link rel="stylesheet" href="../css/index.css">
+	</head>
+	<body class="container">
+		<a href="../index.html">
+			<img class="logo" src="../images/logo.png" alt="UniDB-Logo">
+		</a>
+		<div class="component-container">
+			<form action="dep_create.php" method="POST">	
+			<div>
+				<label>NUMBER</label>
+				<input type="text" name="dep_number" required>
+			</div>
+			<div>
+				<label>NAME</label>
+				<input type="text" name="dep_name" required>
+			</div>
+			<div>
+				<label>PHONE-NUMBER</label>
+				<input type="text" name="dep_phone_number" required>
+			</div>
+			<div>
+				<label>OFFICE-LOCATION</label>
+				<input type="text" name="dep_office_location" required>
+			</div>
+			<div>
+			<label>PROF-SSN</label>
+			<input type="text" name="dep_prof_ssn" >
+		</div>
+			<button class="btn" type="submit">
+				SUBMIT
+			</button>
+			</form>	
+		</div>
+	</body>
+</html>
