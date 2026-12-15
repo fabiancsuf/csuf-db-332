@@ -3,8 +3,8 @@ Cal State Fullerton Databasese-332 Class Project
 
 #Creators
 * Fabian Osegueda
-* 
-* <Name>
+* Rick Sabien Linky
+* Christian Lam
 
 #languages
 * MySql
